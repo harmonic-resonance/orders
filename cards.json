@@ -1,0 +1,279 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "harmonic-resonance",
+    "org_name": "Harmonic Resonance",
+    "repo": "orders",
+    "repo_name": "orders",
+    "title": "Harmonic & Musical Orders",
+    "base_url": "https://harmonic-resonance.github.io/orders",
+    "github_url": "https://github.com/harmonic-resonance/orders",
+    "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://harmonic-resonance.github.io/orders/about/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Long before digital synthesis, musicians, mathematicians, and Benedictine cantors built enduring orders governing sound across four orthogonal axes:",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "About"
+    },
+    "canon/index": {
+      "id": "canon/index",
+      "docname": "canon/index",
+      "type": "article",
+      "title": "Musical & Harmonic Seed Canon",
+      "url": "https://harmonic-resonance.github.io/orders/canon/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "The authoritative shelf lives in resources/shelf.json and is queryable via harmonic-orders shelf --json.",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Musical & Harmonic Seed Canon"
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://harmonic-resonance.github.io/orders/changelog.html",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Initialize harmonic_resonance.orders (code archetype): Classic musical, harmonic, tuning, modal, counterpoint, rhythmic, and organological orders with exact-rational parametric engines..",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "article",
+      "title": "Connect",
+      "url": "https://harmonic-resonance.github.io/orders/connect.html",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Join the discussion, report issues, or contribute via GitHub:",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Connect"
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://harmonic-resonance.github.io/orders/demos/demo.html",
+      "kicker": "Harmonic Resonance • orders",
+      "description_source": "empty",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://harmonic-resonance.github.io/orders/demos/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://harmonic-resonance.github.io/orders/glossary.html",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "A cyclic beat pattern E(k, n) distributing k pulses as evenly as possible across n steps via Bjorklund’s implementation of Euclid’s Book VII GCD algorithm.",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "Harmonic & Musical Orders",
+      "url": "https://harmonic-resonance.github.io/orders/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Music is the acoustic sister of geometry and architecture in the classical Quadrivium. harmonic-resonance/orders gathers the foundational treatises and classification systems of musical order — from Euclid’s Sectio Canonis, Ptolemy…",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/euler_tonnetz_orders.svg",
+      "image_alt": "Euler 1739 5-Limit Harmonic Tonnetz and Monochord Consonance Ladder"
+    },
+    "log/26.337-000000/index": {
+      "id": "log/26.337-000000/index",
+      "docname": "log/26.337-000000/index",
+      "type": "log",
+      "title": "Initialize orders (code)",
+      "url": "https://harmonic-resonance.github.io/orders/log/26.337-000000/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Initialized harmonic_resonance.orders (code archetype) via clerk init: Classic musical, harmonic, tuning, modal, counterpoint, rhythmic, and organological orders with exact-rational parametric engines..",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Initialize orders (code)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.337-000000",
+        "tags": [
+          "init",
+          "code"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://harmonic-resonance.github.io/orders/log/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Chronological development and research log for harmonic_resonance.orders.",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Log"
+    },
+    "modules/api/src/harmonic_resonance/orders/__main__/index": {
+      "id": "modules/api/src/harmonic_resonance/orders/__main__/index",
+      "docname": "modules/api/src/harmonic_resonance/orders/__main__/index",
+      "type": "article",
+      "title": "src.harmonic_resonance.orders.__main__",
+      "url": "https://harmonic-resonance.github.io/orders/modules/api/src/harmonic_resonance/orders/__main__/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Module execution entrypoint for python -m harmonic_resonance.orders.",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "src.harmonic_resonance.orders.__main__"
+    },
+    "modules/api/src/harmonic_resonance/orders/app/index": {
+      "id": "modules/api/src/harmonic_resonance/orders/app/index",
+      "docname": "modules/api/src/harmonic_resonance/orders/app/index",
+      "type": "article",
+      "title": "src.harmonic_resonance.orders.app",
+      "url": "https://harmonic-resonance.github.io/orders/modules/api/src/harmonic_resonance/orders/app/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "CLI entrypoint for querying harmonic-resonance/orders tuning, modal, and groove engines.",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "src.harmonic_resonance.orders.app"
+    },
+    "modules/api/src/harmonic_resonance/orders/catalog/index": {
+      "id": "modules/api/src/harmonic_resonance/orders/catalog/index",
+      "docname": "modules/api/src/harmonic_resonance/orders/catalog/index",
+      "type": "article",
+      "title": "src.harmonic_resonance.orders.catalog",
+      "url": "https://harmonic-resonance.github.io/orders/modules/api/src/harmonic_resonance/orders/catalog/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Typed shelf catalog models and JSON loader for musical and harmonic orders.",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "src.harmonic_resonance.orders.catalog"
+    },
+    "modules/api/src/harmonic_resonance/orders/harvester/index": {
+      "id": "modules/api/src/harmonic_resonance/orders/harvester/index",
+      "docname": "modules/api/src/harmonic_resonance/orders/harvester/index",
+      "type": "article",
+      "title": "src.harmonic_resonance.orders.harvester",
+      "url": "https://harmonic-resonance.github.io/orders/modules/api/src/harmonic_resonance/orders/harvester/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Rights-aware archival harvester and SHA-256 provenance ledger for Harmonic Orders.",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "src.harmonic_resonance.orders.harvester"
+    },
+    "modules/api/src/harmonic_resonance/orders/index": {
+      "id": "modules/api/src/harmonic_resonance/orders/index",
+      "docname": "modules/api/src/harmonic_resonance/orders/index",
+      "type": "article",
+      "title": "src.harmonic_resonance.orders",
+      "url": "https://harmonic-resonance.github.io/orders/modules/api/src/harmonic_resonance/orders/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Classic musical, tuning, modal, counterpoint, rhythmic, and organological orders.",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "src.harmonic_resonance.orders"
+    },
+    "modules/api/src/harmonic_resonance/orders/parametric/index": {
+      "id": "modules/api/src/harmonic_resonance/orders/parametric/index",
+      "docname": "modules/api/src/harmonic_resonance/orders/parametric/index",
+      "type": "article",
+      "title": "src.harmonic_resonance.orders.parametric",
+      "url": "https://harmonic-resonance.github.io/orders/modules/api/src/harmonic_resonance/orders/parametric/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Exact-rational musical tuning, Tonnetz, modal, counterpoint, groove & organology engines.",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "src.harmonic_resonance.orders.parametric"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://harmonic-resonance.github.io/orders/modules/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "API summary for harmonic_resonance.orders:",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Modules"
+    },
+    "process/index": {
+      "id": "process/index",
+      "docname": "process/index",
+      "type": "article",
+      "title": "Gathering, Diagram Capture & Parametric Process",
+      "url": "https://harmonic-resonance.github.io/orders/process/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "harmonic-resonance/orders runs the identical 6-stage Orders Protocol v1.0 shared across all five phi ARCHITECT organizations:",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Gathering, Diagram Capture & Parametric Process"
+    },
+    "studies/index": {
+      "id": "studies/index",
+      "docname": "studies/index",
+      "type": "article",
+      "title": "Parametric Tuning, Modal & Groove Studies",
+      "url": "https://harmonic-resonance.github.io/orders/studies/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "harmonic_resonance.orders.PTOLEMAIC_JUST_SCALE encodes pure 5-limit consonance ratios alongside Leonhard Euler’s 1739 prime-factor consonance index G(p/q) = 1 + sum(p_i - 1):",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/euler_tonnetz_orders.svg",
+      "image_alt": "Euler 1739 5-Limit Harmonic Tonnetz and Monochord Ladder"
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://harmonic-resonance.github.io/orders/todos/",
+      "kicker": "Harmonic Resonance • orders",
+      "description_source": "empty",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "article",
+      "title": "Usage",
+      "url": "https://harmonic-resonance.github.io/orders/usage/",
+      "kicker": "Harmonic Resonance • orders",
+      "description": "Run the orders command-line interface or verify the repository locally with uv on Python 3.13:",
+      "description_source": "fallback",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "image_alt": "Usage"
+    }
+  },
+  "labels": {}
+}

@@ -1,0 +1,253 @@
+src.harmonic_resonance.orders.parametric
+========================================
+
+.. py:module:: src.harmonic_resonance.orders.parametric
+
+.. autoapi-nested-parse::
+
+   Exact-rational musical tuning, Tonnetz, modal, counterpoint, groove & organology engines.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.harmonic_resonance.orders.parametric.PYTHAGOREAN_COMMA
+   src.harmonic_resonance.orders.parametric.SYNTONIC_COMMA
+   src.harmonic_resonance.orders.parametric.PTOLEMAIC_JUST_SCALE
+   src.harmonic_resonance.orders.parametric.GREGORIAN_MODES
+   src.harmonic_resonance.orders.parametric.FUX_SPECIES
+   src.harmonic_resonance.orders.parametric.HORNBOSTEL_SACHS_CLASSES
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.harmonic_resonance.orders.parametric.ScaleStep
+   src.harmonic_resonance.orders.parametric.GregorianModeSpec
+   src.harmonic_resonance.orders.parametric.FuxSpeciesSpec
+   src.harmonic_resonance.orders.parametric.InstrumentClassSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.harmonic_resonance.orders.parametric.octave_reduce
+   src.harmonic_resonance.orders.parametric.cents_from_ratio
+   src.harmonic_resonance.orders.parametric.gradus_suavitatis
+   src.harmonic_resonance.orders.parametric.pythagorean_scale
+   src.harmonic_resonance.orders.parametric.tonality_diamond
+   src.harmonic_resonance.orders.parametric.euclidean_rhythm
+   src.harmonic_resonance.orders.parametric.render_tonnetz_and_tuning_svg
+
+
+Module Contents
+---------------
+
+.. py:data:: PYTHAGOREAN_COMMA
+   :type:  fractions.Fraction
+
+.. py:data:: SYNTONIC_COMMA
+   :type:  fractions.Fraction
+
+.. py:class:: ScaleStep
+
+   Exact rational pitch interval within a tuning canon.
+
+
+   .. py:attribute:: degree
+      :type:  int
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: ratio
+      :type:  fractions.Fraction
+
+
+   .. py:property:: cents
+      :type: float
+
+
+      Logarithmic pitch separation in cents (reference readout only).
+
+
+   .. py:property:: euler_gradus
+      :type: int
+
+
+      Euler's *Gradus Suavitatis* exact consonance index for this interval.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize scale degree with exact rational string, cents, and Euler gradus.
+
+      :returns: JSON-serializable dictionary representation.
+
+
+
+.. py:class:: GregorianModeSpec
+
+   One of the Eight Church Modes (Octoechos) governing Gregorian plainchant.
+
+
+   .. py:attribute:: number
+      :type:  int
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: category
+      :type:  str
+
+
+   .. py:attribute:: final
+      :type:  str
+
+
+   .. py:attribute:: tenor
+      :type:  str
+
+
+   .. py:attribute:: ambitus
+      :type:  str
+
+
+.. py:class:: FuxSpeciesSpec
+
+   One of Johann Joseph Fux's Five Species of strict counterpoint (1725).
+
+
+   .. py:attribute:: species
+      :type:  int
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: ratio_to_cantus
+      :type:  str
+
+
+   .. py:attribute:: dissonance_rule
+      :type:  str
+
+
+.. py:class:: InstrumentClassSpec
+
+   Top-level Hornbostel–Sachs (1914) acoustic-decimal organological class.
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: vibrating_medium
+      :type:  str
+
+
+   .. py:attribute:: groove_stem_examples
+      :type:  tuple[str, ...]
+
+
+.. py:data:: PTOLEMAIC_JUST_SCALE
+   :type:  tuple[ScaleStep, ...]
+
+.. py:data:: GREGORIAN_MODES
+   :type:  tuple[GregorianModeSpec, ...]
+
+.. py:data:: FUX_SPECIES
+   :type:  tuple[FuxSpeciesSpec, ...]
+
+.. py:data:: HORNBOSTEL_SACHS_CLASSES
+   :type:  tuple[InstrumentClassSpec, ...]
+
+.. py:function:: octave_reduce(ratio: fractions.Fraction) -> fractions.Fraction
+
+   Fold any positive rational frequency ratio into the fundamental octave ``[1, 2)``.
+
+   :param ratio: Positive frequency ratio.
+
+   :returns: Exact reduced :class:`fractions.Fraction` in ``[1, 2)``.
+
+   :raises ValueError: If ``ratio <= 0``.
+
+
+.. py:function:: cents_from_ratio(ratio: fractions.Fraction) -> float
+
+   Convert an exact frequency ratio to logarithmic cents (1200 cents per octave).
+
+   :param ratio: Positive frequency ratio.
+
+   :returns: Pitch interval size in cents.
+
+
+.. py:function:: gradus_suavitatis(ratio: fractions.Fraction) -> int
+
+   Compute Leonhard Euler's 1739 *Gradus Suavitatis* consonance index for a reduced ratio.
+
+   For reduced ``p / q``, Euler's exact formula is ``G(p/q) = 1 + sum(p_i - 1)`` over
+   the prime factorization (with multiplicity) of ``p * q``. Lower values indicate
+   purer consonance (``1/1 -> 1``, ``2/1 -> 2``, ``3/2 -> 4``, ``4/3 -> 5``, ``5/4 -> 7``).
+
+   :param ratio: Positive rational frequency interval.
+
+   :returns: Exact integer Euler *Gradus Suavitatis* value.
+
+   :raises ValueError: If ``ratio <= 0``.
+
+
+.. py:function:: pythagorean_scale() -> tuple[ScaleStep, ...]
+
+   Generate the canonical 3-limit Pythagorean diatonic scale from stacked pure fifths (3/2).
+
+   :returns: 8-element tuple from unison ``1/1`` to octave ``2/1`` sorted ascending.
+
+
+.. py:function:: tonality_diamond(odd_limit: int = 11) -> list[list[fractions.Fraction]]
+
+   Generate Harry Partch's odd-limit Otonality / Utonality Diamond matrix.
+
+   :param odd_limit: Largest odd integer identity (e.g. ``5``, ``7``, or ``11``).
+
+   :returns: Square matrix of exact octave-reduced :class:`fractions.Fraction` intervals
+             where rows are Otonalities (numerators) and columns are Utonalities (denominators).
+
+   :raises ValueError: If ``odd_limit < 3`` or even.
+
+
+.. py:function:: euclidean_rhythm(pulses: int, steps: int) -> tuple[int, ...]
+
+   Generate a maximally even Euclidean rhythm ``E(pulses, steps)`` via Bjorklund's algorithm.
+
+   :param pulses: Number of active beat onsets (``0 <= pulses <= steps``).
+   :param steps: Total cyclic subdivisions (``steps >= 1``).
+
+   :returns: Tuple of ``0``/``1`` onset flags of length ``steps``.
+
+   :raises ValueError: If ``steps < 1`` or ``pulses`` lies outside ``[0, steps]``.
+
+
+.. py:function:: render_tonnetz_and_tuning_svg() -> str
+
+   Render a standalone theme-safe SVG of Euler's 5-limit Tonnetz and Monochord ladder.
+
+   :returns: XML-valid SVG document string.
+
+

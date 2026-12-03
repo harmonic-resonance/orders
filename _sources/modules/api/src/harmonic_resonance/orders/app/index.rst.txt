@@ -1,0 +1,39 @@
+src.harmonic_resonance.orders.app
+=================================
+
+.. py:module:: src.harmonic_resonance.orders.app
+
+.. autoapi-nested-parse::
+
+   CLI entrypoint for querying harmonic-resonance/orders tuning, modal, and groove engines.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.harmonic_resonance.orders.app.build_parser
+   src.harmonic_resonance.orders.app.run
+
+
+Module Contents
+---------------
+
+.. py:function:: build_parser() -> argparse.ArgumentParser
+
+   Create the argument parser for the ``harmonic-orders`` CLI.
+
+   :returns: Configured :class:`argparse.ArgumentParser`.
+
+
+.. py:function:: run(argv: list[str] | None = None) -> int
+
+   Execute the ``harmonic-orders`` CLI command.
+
+   :param argv: Optional command-line arguments list.
+
+   :returns: POSIX exit status code (``0`` on success).
+
+

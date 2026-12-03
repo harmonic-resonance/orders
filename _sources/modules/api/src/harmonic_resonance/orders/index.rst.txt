@@ -1,0 +1,588 @@
+src.harmonic_resonance.orders
+=============================
+
+.. py:module:: src.harmonic_resonance.orders
+
+.. autoapi-nested-parse::
+
+   Classic musical, tuning, modal, counterpoint, rhythmic, and organological orders.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/harmonic_resonance/orders/__main__/index
+   /modules/api/src/harmonic_resonance/orders/app/index
+   /modules/api/src/harmonic_resonance/orders/catalog/index
+   /modules/api/src/harmonic_resonance/orders/harvester/index
+   /modules/api/src/harmonic_resonance/orders/parametric/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.harmonic_resonance.orders.DEFAULT_SHELF_PATH
+   src.harmonic_resonance.orders.FUX_SPECIES
+   src.harmonic_resonance.orders.GREGORIAN_MODES
+   src.harmonic_resonance.orders.HORNBOSTEL_SACHS_CLASSES
+   src.harmonic_resonance.orders.PTOLEMAIC_JUST_SCALE
+   src.harmonic_resonance.orders.PYTHAGOREAN_COMMA
+   src.harmonic_resonance.orders.SYNTONIC_COMMA
+   src.harmonic_resonance.orders.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.harmonic_resonance.orders.DrawingPlateSpec
+   src.harmonic_resonance.orders.ImprintMeta
+   src.harmonic_resonance.orders.OrderWork
+   src.harmonic_resonance.orders.PillarSpec
+   src.harmonic_resonance.orders.ShelfCatalog
+   src.harmonic_resonance.orders.MirrorRecord
+   src.harmonic_resonance.orders.FuxSpeciesSpec
+   src.harmonic_resonance.orders.GregorianModeSpec
+   src.harmonic_resonance.orders.InstrumentClassSpec
+   src.harmonic_resonance.orders.ScaleStep
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.harmonic_resonance.orders.load_shelf
+   src.harmonic_resonance.orders.harvest_work
+   src.harmonic_resonance.orders.load_provenance
+   src.harmonic_resonance.orders.plan_harvest
+   src.harmonic_resonance.orders.cents_from_ratio
+   src.harmonic_resonance.orders.euclidean_rhythm
+   src.harmonic_resonance.orders.gradus_suavitatis
+   src.harmonic_resonance.orders.octave_reduce
+   src.harmonic_resonance.orders.pythagorean_scale
+   src.harmonic_resonance.orders.render_tonnetz_and_tuning_svg
+   src.harmonic_resonance.orders.tonality_diamond
+
+
+Package Contents
+----------------
+
+.. py:data:: DEFAULT_SHELF_PATH
+
+.. py:class:: DrawingPlateSpec
+
+   Primary diagram, monochord figure, Tonnetz lattice, or synoptic chart for capture.
+
+
+   .. py:attribute:: plate_id
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: capture_mode
+      :type:  str
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+.. py:class:: ImprintMeta
+
+   Identity metadata for an organization's Orders shelf.
+
+
+   .. py:attribute:: org
+      :type:  str
+
+
+   .. py:attribute:: repo
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: protocol_version
+      :type:  str
+      :value: '1.0'
+
+
+
+.. py:class:: OrderWork
+
+   Catalog entry for a classic musical, tuning, modal, rhythmic, or organological work.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: native_title
+      :type:  str
+
+
+   .. py:attribute:: author
+      :type:  str
+
+
+   .. py:attribute:: year
+      :type:  str
+
+
+   .. py:attribute:: pillar
+      :type:  str
+
+
+   .. py:attribute:: order_kind
+      :type:  str
+
+
+   .. py:attribute:: rights_status
+      :type:  str
+
+
+   .. py:attribute:: stage
+      :type:  str
+
+
+   .. py:attribute:: languages
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: archive_urls
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: drawing_plates
+      :type:  tuple[DrawingPlateSpec, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: parametric_target
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: cross_org_refs
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+   .. py:property:: harvestable
+      :type: bool
+
+
+      Return whether primary scans or open specifications may be mirrored automatically.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this work entry to a JSON-compatible dictionary.
+
+      :returns: Dictionary representation of the work record.
+
+
+
+.. py:class:: PillarSpec
+
+   Thematic pillar grouping related musical, acoustic, and rhythmic order canons.
+
+
+   .. py:attribute:: key
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: accent
+      :type:  str
+
+
+.. py:class:: ShelfCatalog
+
+   Complete typed catalog loaded from ``resources/shelf.json``.
+
+
+   .. py:attribute:: imprint
+      :type:  ImprintMeta
+
+
+   .. py:attribute:: pillars
+      :type:  dict[str, PillarSpec]
+
+
+   .. py:attribute:: stages
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: works
+      :type:  tuple[OrderWork, ...]
+      :value: ()
+
+
+
+   .. py:method:: by_pillar(pillar_key: str) -> tuple[OrderWork, ...]
+
+      Filter works belonging to a specific pillar key.
+
+      :param pillar_key: Canonical pillar slug from :attr:`pillars`.
+
+      :returns: Tuple of matching :class:`OrderWork` entries.
+
+
+
+   .. py:method:: get(slug: str) -> OrderWork | None
+
+      Look up a single work by its unique slug.
+
+      :param slug: Kebab-case work identifier.
+
+      :returns: Matching :class:`OrderWork`, or ``None`` if absent.
+
+
+
+   .. py:method:: all_plates() -> tuple[tuple[OrderWork, DrawingPlateSpec], ...]
+
+      Return every registered diagram plate paired with its parent work.
+
+      :returns: Tuple of ``(OrderWork, DrawingPlateSpec)`` pairs across the shelf.
+
+
+
+   .. py:method:: summary() -> dict[str, Any]
+
+      Compute machine-readable readiness and coverage metrics for the shelf.
+
+      :returns: Summary dictionary with work, plate, pillar, rights, and stage counts.
+
+
+
+.. py:function:: load_shelf(path: pathlib.Path = DEFAULT_SHELF_PATH) -> ShelfCatalog
+
+   Load and validate a Harmonic Resonance Orders shelf manifest from JSON.
+
+   :param path: Filesystem path to ``shelf.json``.
+
+   :returns: Validated :class:`ShelfCatalog` instance.
+
+   :raises ValueError: If a work references an unknown pillar or lifecycle stage.
+
+
+.. py:class:: MirrorRecord
+
+   Verified download provenance entry persisted in ``resources/provenance.json``.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: url
+      :type:  str
+
+
+   .. py:attribute:: mirror_rel
+      :type:  str
+
+
+   .. py:attribute:: sha256
+      :type:  str
+
+
+   .. py:attribute:: size_bytes
+      :type:  int
+
+
+   .. py:attribute:: content_type
+      :type:  str
+
+
+   .. py:attribute:: fetched_utc
+      :type:  str
+
+
+.. py:function:: harvest_work(slug: str, shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, mirror_dir: pathlib.Path = _DEFAULT_MIRROR_DIR, provenance_path: pathlib.Path = _DEFAULT_PROVENANCE_PATH, timeout_s: int = 30) -> list[MirrorRecord]
+
+   Download public-domain or open-standard archival sources for a work with SHA-256 tracking.
+
+   :param slug: Canonical work slug in ``shelf.json``.
+   :param shelf_path: Path to ``shelf.json``.
+   :param mirror_dir: Git-ignored mirror storage root.
+   :param provenance_path: Tracked JSON ledger path.
+   :param timeout_s: HTTP request timeout in seconds.
+
+   :returns: List of newly recorded :class:`MirrorRecord` items.
+
+   :raises ValueError: If the slug is unknown or not cleared for automated harvesting.
+
+
+.. py:function:: load_provenance(path: pathlib.Path = _DEFAULT_PROVENANCE_PATH) -> list[MirrorRecord]
+
+   Read verified mirror records from ``resources/provenance.json``.
+
+   :param path: Path to provenance ledger JSON.
+
+   :returns: List of recorded :class:`MirrorRecord` entries.
+
+
+.. py:function:: plan_harvest(shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, slug: str | None = None) -> list[dict[str, object]]
+
+   Build an offline dry-run acquisition manifest respecting copyright policy.
+
+   :param shelf_path: Path to ``resources/shelf.json``.
+   :param slug: Optional single work slug filter.
+
+   :returns: List of harvest plan entries detailing allowed public-domain/open targets.
+
+
+.. py:data:: FUX_SPECIES
+   :type:  tuple[FuxSpeciesSpec, ...]
+
+.. py:data:: GREGORIAN_MODES
+   :type:  tuple[GregorianModeSpec, ...]
+
+.. py:data:: HORNBOSTEL_SACHS_CLASSES
+   :type:  tuple[InstrumentClassSpec, ...]
+
+.. py:data:: PTOLEMAIC_JUST_SCALE
+   :type:  tuple[ScaleStep, ...]
+
+.. py:data:: PYTHAGOREAN_COMMA
+   :type:  fractions.Fraction
+
+.. py:data:: SYNTONIC_COMMA
+   :type:  fractions.Fraction
+
+.. py:class:: FuxSpeciesSpec
+
+   One of Johann Joseph Fux's Five Species of strict counterpoint (1725).
+
+
+   .. py:attribute:: species
+      :type:  int
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: ratio_to_cantus
+      :type:  str
+
+
+   .. py:attribute:: dissonance_rule
+      :type:  str
+
+
+.. py:class:: GregorianModeSpec
+
+   One of the Eight Church Modes (Octoechos) governing Gregorian plainchant.
+
+
+   .. py:attribute:: number
+      :type:  int
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: category
+      :type:  str
+
+
+   .. py:attribute:: final
+      :type:  str
+
+
+   .. py:attribute:: tenor
+      :type:  str
+
+
+   .. py:attribute:: ambitus
+      :type:  str
+
+
+.. py:class:: InstrumentClassSpec
+
+   Top-level Hornbostel–Sachs (1914) acoustic-decimal organological class.
+
+
+   .. py:attribute:: code
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: vibrating_medium
+      :type:  str
+
+
+   .. py:attribute:: groove_stem_examples
+      :type:  tuple[str, ...]
+
+
+.. py:class:: ScaleStep
+
+   Exact rational pitch interval within a tuning canon.
+
+
+   .. py:attribute:: degree
+      :type:  int
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: ratio
+      :type:  fractions.Fraction
+
+
+   .. py:property:: cents
+      :type: float
+
+
+      Logarithmic pitch separation in cents (reference readout only).
+
+
+   .. py:property:: euler_gradus
+      :type: int
+
+
+      Euler's *Gradus Suavitatis* exact consonance index for this interval.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize scale degree with exact rational string, cents, and Euler gradus.
+
+      :returns: JSON-serializable dictionary representation.
+
+
+
+.. py:function:: cents_from_ratio(ratio: fractions.Fraction) -> float
+
+   Convert an exact frequency ratio to logarithmic cents (1200 cents per octave).
+
+   :param ratio: Positive frequency ratio.
+
+   :returns: Pitch interval size in cents.
+
+
+.. py:function:: euclidean_rhythm(pulses: int, steps: int) -> tuple[int, ...]
+
+   Generate a maximally even Euclidean rhythm ``E(pulses, steps)`` via Bjorklund's algorithm.
+
+   :param pulses: Number of active beat onsets (``0 <= pulses <= steps``).
+   :param steps: Total cyclic subdivisions (``steps >= 1``).
+
+   :returns: Tuple of ``0``/``1`` onset flags of length ``steps``.
+
+   :raises ValueError: If ``steps < 1`` or ``pulses`` lies outside ``[0, steps]``.
+
+
+.. py:function:: gradus_suavitatis(ratio: fractions.Fraction) -> int
+
+   Compute Leonhard Euler's 1739 *Gradus Suavitatis* consonance index for a reduced ratio.
+
+   For reduced ``p / q``, Euler's exact formula is ``G(p/q) = 1 + sum(p_i - 1)`` over
+   the prime factorization (with multiplicity) of ``p * q``. Lower values indicate
+   purer consonance (``1/1 -> 1``, ``2/1 -> 2``, ``3/2 -> 4``, ``4/3 -> 5``, ``5/4 -> 7``).
+
+   :param ratio: Positive rational frequency interval.
+
+   :returns: Exact integer Euler *Gradus Suavitatis* value.
+
+   :raises ValueError: If ``ratio <= 0``.
+
+
+.. py:function:: octave_reduce(ratio: fractions.Fraction) -> fractions.Fraction
+
+   Fold any positive rational frequency ratio into the fundamental octave ``[1, 2)``.
+
+   :param ratio: Positive frequency ratio.
+
+   :returns: Exact reduced :class:`fractions.Fraction` in ``[1, 2)``.
+
+   :raises ValueError: If ``ratio <= 0``.
+
+
+.. py:function:: pythagorean_scale() -> tuple[ScaleStep, ...]
+
+   Generate the canonical 3-limit Pythagorean diatonic scale from stacked pure fifths (3/2).
+
+   :returns: 8-element tuple from unison ``1/1`` to octave ``2/1`` sorted ascending.
+
+
+.. py:function:: render_tonnetz_and_tuning_svg() -> str
+
+   Render a standalone theme-safe SVG of Euler's 5-limit Tonnetz and Monochord ladder.
+
+   :returns: XML-valid SVG document string.
+
+
+.. py:function:: tonality_diamond(odd_limit: int = 11) -> list[list[fractions.Fraction]]
+
+   Generate Harry Partch's odd-limit Otonality / Utonality Diamond matrix.
+
+   :param odd_limit: Largest odd integer identity (e.g. ``5``, ``7``, or ``11``).
+
+   :returns: Square matrix of exact octave-reduced :class:`fractions.Fraction` intervals
+             where rows are Otonalities (numerators) and columns are Utonalities (denominators).
+
+   :raises ValueError: If ``odd_limit < 3`` or even.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+
