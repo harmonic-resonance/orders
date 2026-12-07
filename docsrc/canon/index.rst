@@ -1,41 +1,20 @@
 :navigation: header
 :order: 20
 :nav_title: Canon
+:breadcrumb_title: Canon
+:kicker: 4 Pillars · 18 Canonical Works
+:excerpt: 18 foundational works organized hierarchically across 4 structural pillars, linking archival witnesses, drawing plates, and executable models.
+:description: 18 foundational works organized hierarchically across 4 structural pillars, linking archival witnesses, drawing plates, and executable models.
+:featured_image: /_static/images/plates/pillar_tuning-temperament.svg
+:card_image: /_static/images/plates/pillar_tuning-temperament.svg
 
-=================================
-Musical & Harmonic Seed Canon
-=================================
+Harmonic & Musical Orders Canon
+===============================
 
-.. rubric:: 18 Foundational Works Across Four Pillars (18 Targeted Diagrams & Plates)
+.. rubric:: 18 Foundational Works Organized into 4 Hierarchical Pillars
 
-The authoritative shelf lives in ``resources/shelf.json`` and is queryable via ``harmonic-orders shelf --json``.
+18 foundational works organized hierarchically across 4 structural pillars, linking archival witnesses, drawing plates, and executable models. Select any pillar below to browse its curated collection of individual works:
 
-.. list-table::
-   :header-rows: 1
-   :widths: 18 32 14 10 26
-
-   * - Pillar
-     - Classic Works & Canons
-     - Rights
-     - Stage
-     - Key Plates & Parametric Models
-   * - **Tuning & Temperament**
-     - **Euclid** (*Sectio Canonis*, Pilot #1), Aristoxenus, **Ptolemy** (*Harmonika*), Boethius, **Zarlino** (*Senario*), **Euler** (*Tentamen / Tonnetz*, Pilot #2), Helmholtz, **Partch** (*Genesis of a Music*)
-     - 7 PD / 1 Ref
-     - ``stage_5``
-     - 3-limit Pythagorean, 5-limit Just Intonation, exact commas, *Gradus Suavitatis*, 11-limit Tonality Diamond, *Tonnetz* SVG.
-   * - **Modes, Chant & Counterpoint**
-     - **Guido of Arezzo** (*Micrologus* & Hand), **Eight Church Modes** (*Octoechos*), **Rameau** (*Traité*), **Fux** (*Gradus ad Parnassum*), **Hugo Riemann** (*P/L/R*)
-     - Public Domain
-     - ``stage_5``
-     - 8 Gregorian modes (``chants`` / Mount Angel), 5 Counterpoint species, root-inversion normalization (``chordulator``).
-   * - **Rhythm, Meter & Groove**
-     - **Philippe de Vitry** (*Ars Nova*), **Euclidean Rhythms / Clave / Tala** (Bjorklund / Toussaint), **Slonimsky** (*Thesaurus*)
-     - PD / Open / Ref
-     - ``stage_5``
-     - Mensural trees, Bjorklund ``E(k,n)`` groove generator (``groove`` / ``midiator``), symmetrical scales.
-   * - **Organology & Notation**
-     - **Hornbostel–Sachs** (1914 Decimal Instrument Classification), **MIDI / MusicXML / CSML**
-     - PD / Open
-     - ``stage_5``
-     - Dewey-derived acoustic vibration tree for ``groove`` stems & ``soundfonts``; open score/chord stack.
+.. collection::
+   :sort: order
+   :layout: cards

@@ -8,28 +8,36 @@
 Harmonic & Musical Orders
 =========================
 
+.. image:: _static/medallion.svg
+   :alt: Harmonic and Musical Orders Medallion
+   :class: repo-medallion-hero
+
 .. include:: intro.rst
 
-.. figure:: _static/images/euler_tonnetz_orders.svg
-   :alt: Euler 1739 5-Limit Harmonic Tonnetz and Monochord Consonance Ladder
-   :align: center
+Collections & Parametric Studies
+--------------------------------
 
-   **Euler's 1739 5-limit *Tonnetz* (*Speculum Musicum*)** paired with the **Ptolemaic/Zarlino Monochord & *Gradus Suavitatis* Consonance Ladder**, generated directly from :mod:`harmonic_resonance.orders.parametric`.
+.. card:: canon/index
+   :layout: hero
+   :highlights: Harmonic Ratios, Monochords &… <canon/tuning-temperament/index>, Modal Systems, Chant & Species… <canon/modes-chant-counterpoint/index>, Mensural Proportion, Rhythmic… <canon/rhythm-meter-groove/index>, Instrument Taxonomies & Symbolic… <canon/organology-notation/index>
 
-Core Pillars & Cross-Org Constellation
---------------------------------------
+.. card:: studies/index
+   :layout: hero
+   :highlights: Just Intonation & Tonnetz <studies/just-intonation-tonnetz/index>, Gregorian Octoechos <studies/gregorian-octoechos/index>, Euclidean Rhythms <studies/euclidean-rhythms/index>, Hornbostel–Sachs <studies/hornbostel-sachs-organology/index>
 
-- **Gathering & Diagram-Capture Process** (:doc:`process/index`) — Our shared 6-stage Orders Protocol linking historical treatises and diagrams to exact parametric music engines.
-- **Musical Orders Canon** (:doc:`canon/index`) — 18 foundational works across *Tuning & Temperament*, *Modes, Chant & Counterpoint*, *Mensural & Groove Cycles*, and *Organology & Notation*.
-- **Parametric Harmonic & Groove Studies** (:doc:`studies/index`) — Exact 3-limit & 5-limit scales, Euler's *Gradus Suavitatis*, Partch's Tonality Diamond, the Eight Gregorian Modes, Fux's Five Species, Hornbostel–Sachs classes, and Euclidean rhythm cycles.
-- **Five-Org Orders Constellation** — Sibling to `phiarchitect/orders <https://phiarchitect.github.io/orders>`_, `photon-platform/orders <https://photon-platform.github.io/orders>`_, `geometor/orders <https://geometor.github.io/orders>`_, and `phi-WORKS/orders <https://phi-WORKS.github.io/orders>`_.
+Five-Org Orders Constellation
+-----------------------------
+
+- `phiarchitect/orders <https://phiarchitect.github.io/orders>`_ — Classical architectural canons (`vitruvius <https://phiarchitect.github.io/vitruvius/>`_, `vignola <https://phiarchitect.github.io/vignola/>`_, `palladio <https://phiarchitect.github.io/palladio/>`_)
+- `photon-platform/orders <https://photon-platform.github.io/orders>`_ — Library systems, natural taxonomies, and periodic orders
+- `geometor/orders <https://geometor.github.io/orders>`_ — Exact symbolic proportional, polyhedral, and symmetry orders
+- `phi-WORKS/orders <https://phi-works.github.io/orders>`_ — Joinery canons, ISO tolerances, kinematics, and habitat permanence
 
 .. toctree::
    :hidden:
    :maxdepth: 2
 
    about/index
-   process/index
    canon/index
    studies/index
    usage/index

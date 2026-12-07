@@ -18,7 +18,13 @@ Classic musical, harmonic, tuning, modal, counterpoint, rhythmic, and organologi
 - `resources/shelf.json` — Master shelf of 18 classical musical & acoustic works across 4 pillars (`tuning-temperament`, `modes-chant-counterpoint`, `rhythm-meter-groove`, `organology-notation`) tracking 18 targeted diagrams/plates.
 - `src/harmonic_resonance/orders/catalog.py` & `harvester.py` — Shared Orders Protocol v1.0 typed catalog loader and SHA-256 rights-aware archival harvester.
 - `src/harmonic_resonance/orders/parametric.py` — Exact-rational (`fractions.Fraction`) **Pythagorean 3-limit** & **Ptolemaic/Zarlino 5-limit Just Intonation** scales, exact commas (`531441/524288`, `81/80`), **Euler *Gradus Suavitatis***, **Harry Partch odd-limit Tonality Diamond**, **Eight Gregorian Church Modes**, **Fux Five Species of Counterpoint**, **Hornbostel–Sachs** decimal organology, **Euclidean Rhythm** Bjorklund generator (`E(k, n)`), and standalone **Euler 5-limit *Tonnetz* SVG** generator.
-- `docsrc/` — Sphinx Foundation portal documenting the Orders Protocol, seed canon, and parametric harmonic studies.
+- `docsrc/` — Sphinx Foundation portal documenting the 18-work musical canon (`docsrc/canon/`), parametric harmonic studies (`docsrc/studies/`), usage, and demos.
+
+### Six-Stage Orders Protocol v1.0 (Internal Workflow)
+
+1. **Shelf & Mirror (`resources/shelf.json`, `harvester.py`)**: Register primary music treatises and mirror PD/open sources into git-ignored `resources/mirror/<slug>/` with SHA-256 provenance in `resources/provenance.json`.
+2. **Folio Capture & Codex (`publish folio-ingest`, `publish folio`, `publish assemble`)**: Render 300-DPI `<NNNN>.png` scans, inspect via vision (never PDF OCR), calibrate monochord/*Tonnetz* diagrams as `.euclid-graphic` SVGs and plates as `dark-plate` rasters.
+3. **Exact Parametric Modeling (`src/harmonic_resonance/orders/parametric.py`)**: Keep every pitch ratio exact in `fractions.Fraction` and emit SVGs, tuning tables, and rhythmic patterns for `groove`, `chordulator`, `chants`, and `phi-midi`.
 
 ---
 
