@@ -8,7 +8,7 @@
     "title": "Harmonic & Musical Orders",
     "base_url": "https://harmonic-resonance.github.io/orders",
     "github_url": "https://github.com/harmonic-resonance/orders",
-    "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png"
+    "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg"
   },
   "cards": {
     "about/index": {
@@ -20,20 +20,505 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Long before digital synthesis, musicians, mathematicians, and Benedictine cantors built enduring orders governing sound across four orthogonal axes:",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "About"
     },
     "canon/index": {
       "id": "canon/index",
       "docname": "canon/index",
       "type": "article",
-      "title": "Musical & Harmonic Seed Canon",
+      "title": "Harmonic & Musical Orders Canon",
       "url": "https://harmonic-resonance.github.io/orders/canon/",
       "kicker": "Harmonic Resonance • orders",
-      "description": "The authoritative shelf lives in resources/shelf.json and is queryable via harmonic-orders shelf --json.",
-      "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
-      "image_alt": "Musical & Harmonic Seed Canon"
+      "hero_kicker": "4 Pillars · 18 Canonical Works",
+      "description": "18 foundational works organized hierarchically across 4 structural pillars, linking archival witnesses, drawing plates, and executable models.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/pillar_tuning-temperament.svg",
+      "image_alt": "Harmonic & Musical Orders Canon"
+    },
+    "canon/modes-chant-counterpoint/fux-gradus-ad-parnassum-1725": {
+      "id": "canon/modes-chant-counterpoint/fux-gradus-ad-parnassum-1725",
+      "docname": "canon/modes-chant-counterpoint/fux-gradus-ad-parnassum-1725",
+      "type": "article",
+      "title": "Steps to Parnassus (The Five Species of Strict Counterpoint)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/modes-chant-counterpoint/fux-gradus-ad-parnassum-1725.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Johann Joseph Fux · 1725 · Prescriptive Code",
+      "description": "Trained Haydn, Mozart, and Beethoven through progressive formal constraint layers.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_fux-gradus-ad-parnassum-1725.svg",
+      "image_alt": "Steps to Parnassus (The Five Species of Strict Counterpoint)",
+      "facets": {
+        "author": "Johann Joseph Fux",
+        "year": "1725",
+        "year_sort": 1725,
+        "year_display": "1725",
+        "languages": [
+          "Latin",
+          "English"
+        ]
+      }
+    },
+    "canon/modes-chant-counterpoint/guido-micrologus-hand": {
+      "id": "canon/modes-chant-counterpoint/guido-micrologus-hand",
+      "docname": "canon/modes-chant-counterpoint/guido-micrologus-hand",
+      "type": "article",
+      "title": "Micrologus & the Guidonian Hand (Staff Notation & Hexachord Order)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/modes-chant-counterpoint/guido-micrologus-hand.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Guido of Arezzo (Benedictine Monk) · c. 1026 · Formal Grammar",
+      "description": "Benedictine origin of modern staff notation — directly linked to chants and Mount Angel Abbey.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_guido-micrologus-hand.svg",
+      "image_alt": "Micrologus & the Guidonian Hand (Staff Notation & Hexachord Order)",
+      "facets": {
+        "author": "Guido of Arezzo (Benedictine Monk)",
+        "year": "c. 1026",
+        "year_sort": 1026,
+        "year_display": "c. 1026",
+        "languages": [
+          "Latin",
+          "English"
+        ]
+      }
+    },
+    "canon/modes-chant-counterpoint/index": {
+      "id": "canon/modes-chant-counterpoint/index",
+      "docname": "canon/modes-chant-counterpoint/index",
+      "type": "article",
+      "title": "Modal Systems, Chant & Species Counterpoint",
+      "url": "https://harmonic-resonance.github.io/orders/canon/modes-chant-counterpoint/",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Pillar 2 · 5 Works",
+      "description": "Guidonian hexachords, Gregorian Octoechos, Fux’s Five Species, Rameau’s fundamental bass, and Neo-Riemannian groups — 5 canonical entries (Monk), (Solesmes), Rameau, Fux, Riemann).",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/pillar_modes-chant-counterpoint.svg",
+      "image_alt": "Modal Systems, Chant & Species Counterpoint"
+    },
+    "canon/modes-chant-counterpoint/octoechos-gregorian-modes": {
+      "id": "canon/modes-chant-counterpoint/octoechos-gregorian-modes",
+      "docname": "canon/modes-chant-counterpoint/octoechos-gregorian-modes",
+      "type": "article",
+      "title": "The Eight Church Modes (Octoechos & Liber Usualis Modal Order)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/modes-chant-counterpoint/octoechos-gregorian-modes.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Gregorian & Benedictine Monastic Tradition (Solesmes) · c. 800–1961 · Formal Grammar",
+      "description": "Living liturgical modal order sung daily at Benedictine abbeys including Mount Angel.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_octoechos-gregorian-modes.svg",
+      "image_alt": "The Eight Church Modes (Octoechos & Liber Usualis Modal Order)",
+      "facets": {
+        "author": "Gregorian & Benedictine Monastic Tradition (Solesmes)",
+        "year": "c. 800–1961",
+        "year_sort": 800,
+        "year_display": "c. 800–1961",
+        "languages": [
+          "Latin"
+        ]
+      }
+    },
+    "canon/modes-chant-counterpoint/rameau-traite-harmonie-1722": {
+      "id": "canon/modes-chant-counterpoint/rameau-traite-harmonie-1722",
+      "docname": "canon/modes-chant-counterpoint/rameau-traite-harmonie-1722",
+      "type": "article",
+      "title": "Treatise on Harmony Reduced to Its Natural Principles",
+      "url": "https://harmonic-resonance.github.io/orders/canon/modes-chant-counterpoint/rameau-traite-harmonie-1722.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Jean-Philippe Rameau · 1722 · Formal Grammar",
+      "description": "Foundation of modern functional harmony and chord-symbol abstraction.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_rameau-traite-harmonie-1722.svg",
+      "image_alt": "Treatise on Harmony Reduced to Its Natural Principles",
+      "facets": {
+        "author": "Jean-Philippe Rameau",
+        "year": "1722",
+        "year_sort": 1722,
+        "year_display": "1722",
+        "languages": [
+          "French",
+          "English"
+        ]
+      }
+    },
+    "canon/modes-chant-counterpoint/riemann-tonnetz-transformations": {
+      "id": "canon/modes-chant-counterpoint/riemann-tonnetz-transformations",
+      "docname": "canon/modes-chant-counterpoint/riemann-tonnetz-transformations",
+      "type": "article",
+      "title": "Harmony Simplified & Neo-Riemannian Pitch-Space Transformations (P, L, R)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/modes-chant-counterpoint/riemann-tonnetz-transformations.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Hugo Riemann · 1893 · Symmetry Order",
+      "description": "Turns harmonic progression into exact group-theoretic geometric reflections.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_riemann-tonnetz-transformations.svg",
+      "image_alt": "Harmony Simplified & Neo-Riemannian Pitch-Space Transformations (P, L, R)",
+      "facets": {
+        "author": "Hugo Riemann",
+        "year": "1893",
+        "year_sort": 1893,
+        "year_display": "1893",
+        "languages": [
+          "German",
+          "English"
+        ]
+      }
+    },
+    "canon/organology-notation/hornbostel-sachs-organology-1914": {
+      "id": "canon/organology-notation/hornbostel-sachs-organology-1914",
+      "docname": "canon/organology-notation/hornbostel-sachs-organology-1914",
+      "type": "article",
+      "title": "Systematics of Musical Instruments (Hornbostel–Sachs Decimal Classification)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/organology-notation/hornbostel-sachs-organology-1914.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Erich Moritz von Hornbostel & Curt Sachs · 1914 · Library Classification",
+      "description": "Direct cousin of Dewey & UDC inside musicology — classifies soundfonts and groove stems rigorously.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_hornbostel-sachs-organology-1914.svg",
+      "image_alt": "Systematics of Musical Instruments (Hornbostel–Sachs Decimal Classification)",
+      "facets": {
+        "author": "Erich Moritz von Hornbostel & Curt Sachs",
+        "year": "1914",
+        "year_sort": 1914,
+        "year_display": "1914",
+        "languages": [
+          "German",
+          "English"
+        ]
+      }
+    },
+    "canon/organology-notation/index": {
+      "id": "canon/organology-notation/index",
+      "docname": "canon/organology-notation/index",
+      "type": "article",
+      "title": "Instrument Taxonomies & Symbolic Prescriptions",
+      "url": "https://harmonic-resonance.github.io/orders/canon/organology-notation/",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Pillar 4 · 2 Works",
+      "description": "Hornbostel–Sachs decimal organology and open digital score/chord protocols (MIDI, MusicXML, CSML) — 2 canonical entries (Sachs, harmonic-resonance).",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/pillar_organology-notation.svg",
+      "image_alt": "Instrument Taxonomies & Symbolic Prescriptions"
+    },
+    "canon/organology-notation/midi-musicxml-csml-prescriptions": {
+      "id": "canon/organology-notation/midi-musicxml-csml-prescriptions",
+      "docname": "canon/organology-notation/midi-musicxml-csml-prescriptions",
+      "type": "article",
+      "title": "MIDI 1.0/2.0, MusicXML & Chord Sheet Markup Language (CSML)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/organology-notation/midi-musicxml-csml-prescriptions.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "MIDI Association / W3C Music Notation CG / harmonic-resonance · 1983–2026 · Formal Grammar",
+      "description": "Operational bridge from classical music theory into executable audio and rehearsal charts.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_midi-musicxml-csml-prescriptions.svg",
+      "image_alt": "MIDI 1.0/2.0, MusicXML & Chord Sheet Markup Language (CSML)",
+      "facets": {
+        "author": "MIDI Association / W3C Music Notation CG / harmonic-resonance",
+        "year": "1983–2026",
+        "year_sort": 1983,
+        "year_display": "1983–2026",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/rhythm-meter-groove/euclidean-rhythms-clave-tala": {
+      "id": "canon/rhythm-meter-groove/euclidean-rhythms-clave-tala",
+      "docname": "canon/rhythm-meter-groove/euclidean-rhythms-clave-tala",
+      "type": "article",
+      "title": "Euclidean Rhythms, Clave Cycles & Cyclic Groove Geometry",
+      "url": "https://harmonic-resonance.github.io/orders/canon/rhythm-meter-groove/euclidean-rhythms-clave-tala.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Godfried Toussaint (World Rhythmic Traditions) · 2005 · Symmetry Order",
+      "description": "Proves Euclid’s Book VII division algorithm generates the backbone grooves of world music.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_euclidean-rhythms-clave-tala.svg",
+      "image_alt": "Euclidean Rhythms, Clave Cycles & Cyclic Groove Geometry",
+      "facets": {
+        "author": "Godfried Toussaint (World Rhythmic Traditions)",
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/rhythm-meter-groove/index": {
+      "id": "canon/rhythm-meter-groove/index",
+      "docname": "canon/rhythm-meter-groove/index",
+      "type": "article",
+      "title": "Mensural Proportion, Rhythmic Cycles & Groove Orders",
+      "url": "https://harmonic-resonance.github.io/orders/canon/rhythm-meter-groove/",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Pillar 3 · 3 Works",
+      "description": "Ars Nova mensural hierarchies, Euclidean/clave cycles, Tala meters, and symmetrical scale interpolation — 3 canonical entries (Vitry, Traditions), Slonimsky).",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/pillar_rhythm-meter-groove.svg",
+      "image_alt": "Mensural Proportion, Rhythmic Cycles & Groove Orders"
+    },
+    "canon/rhythm-meter-groove/slonimsky-thesaurus-scales": {
+      "id": "canon/rhythm-meter-groove/slonimsky-thesaurus-scales",
+      "docname": "canon/rhythm-meter-groove/slonimsky-thesaurus-scales",
+      "type": "article",
+      "title": "Thesaurus of Scales and Melodic Patterns (Symmetrical Octave Divisions)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/rhythm-meter-groove/slonimsky-thesaurus-scales.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Nicolas Slonimsky · 1947 · Symmetry Order",
+      "description": "Exhaustive combinatorial order over the 12-tone chromatic circle.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_slonimsky-thesaurus-scales.svg",
+      "image_alt": "Thesaurus of Scales and Melodic Patterns (Symmetrical Octave Divisions)",
+      "facets": {
+        "author": "Nicolas Slonimsky",
+        "year": "1947",
+        "year_sort": 1947,
+        "year_display": "1947",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/rhythm-meter-groove/vitry-ars-nova-mensural": {
+      "id": "canon/rhythm-meter-groove/vitry-ars-nova-mensural",
+      "docname": "canon/rhythm-meter-groove/vitry-ars-nova-mensural",
+      "type": "article",
+      "title": "Ars Nova (Hierarchical Mensural Time: Modus, Tempus, Prolatio)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/rhythm-meter-groove/vitry-ars-nova-mensural.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Philippe de Vitry · c. 1322 · Systems Hierarchy",
+      "description": "Codified duple and triple rhythmic division as a formal nested hierarchy.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_vitry-ars-nova-mensural.svg",
+      "image_alt": "Ars Nova (Hierarchical Mensural Time: Modus, Tempus, Prolatio)",
+      "facets": {
+        "author": "Philippe de Vitry",
+        "year": "c. 1322",
+        "year_sort": 1322,
+        "year_display": "c. 1322",
+        "languages": [
+          "Latin"
+        ]
+      }
+    },
+    "canon/tuning-temperament/aristoxenus-elementa-harmonica": {
+      "id": "canon/tuning-temperament/aristoxenus-elementa-harmonica",
+      "docname": "canon/tuning-temperament/aristoxenus-elementa-harmonica",
+      "type": "article",
+      "title": "Elements of Harmony (Tetrachord Genera & Continuous Pitch Space)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/tuning-temperament/aristoxenus-elementa-harmonica.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Aristoxenus of Tarentum · c. 320 BCE · Harmonic Proportion",
+      "description": "Earliest surviving systematic treatise of Western music theory.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_aristoxenus-elementa-harmonica.svg",
+      "image_alt": "Elements of Harmony (Tetrachord Genera & Continuous Pitch Space)",
+      "facets": {
+        "author": "Aristoxenus of Tarentum",
+        "year": "c. 320 BCE",
+        "year_sort": -320,
+        "year_display": "c. 320 BCE",
+        "languages": [
+          "Greek",
+          "English"
+        ]
+      }
+    },
+    "canon/tuning-temperament/boethius-de-institutione-musica": {
+      "id": "canon/tuning-temperament/boethius-de-institutione-musica",
+      "docname": "canon/tuning-temperament/boethius-de-institutione-musica",
+      "type": "article",
+      "title": "Fundamentals of Music (Quadrivium & Tripartite Cosmic Order)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/tuning-temperament/boethius-de-institutione-musica.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Anicius Manlius Severinus Boethius · c. 510 CE · Harmonic Proportion",
+      "description": "Defined Musica Mundana, Musica Humana, and Musica Instrumentalis.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_boethius-de-institutione-musica.svg",
+      "image_alt": "Fundamentals of Music (Quadrivium & Tripartite Cosmic Order)",
+      "facets": {
+        "author": "Anicius Manlius Severinus Boethius",
+        "year": "c. 510 CE",
+        "year_sort": 510,
+        "year_display": "c. 510 CE",
+        "languages": [
+          "Latin",
+          "English"
+        ]
+      }
+    },
+    "canon/tuning-temperament/euclid-sectio-canonis": {
+      "id": "canon/tuning-temperament/euclid-sectio-canonis",
+      "docname": "canon/tuning-temperament/euclid-sectio-canonis",
+      "type": "article",
+      "title": "Division of the Canon (Monochord Harmonic Propositions)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/tuning-temperament/euclid-sectio-canonis.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Euclid of Alexandria (Pythagorean Tradition) · c. 300 BCE · Harmonic Proportion",
+      "description": "Direct Quadrivium twin of Euclid’s Elements — proves musical intervals axiomatically.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_euclid-sectio-canonis.svg",
+      "image_alt": "Division of the Canon (Monochord Harmonic Propositions)",
+      "facets": {
+        "author": "Euclid of Alexandria (Pythagorean Tradition)",
+        "year": "c. 300 BCE",
+        "year_sort": -300,
+        "year_display": "c. 300 BCE",
+        "languages": [
+          "Greek",
+          "Latin",
+          "English"
+        ]
+      }
+    },
+    "canon/tuning-temperament/euler-tentamen-tonnetz-1739": {
+      "id": "canon/tuning-temperament/euler-tentamen-tonnetz-1739",
+      "docname": "canon/tuning-temperament/euler-tentamen-tonnetz-1739",
+      "type": "article",
+      "title": "Essay on a New Theory of Music (Tonnetz Pitch Lattice & Gradus Suavitatis)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/tuning-temperament/euler-tentamen-tonnetz-1739.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Leonhard Euler · 1739 · Symmetry Order",
+      "description": "Turns harmonic consonance into an exact number-theoretic lattice order.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_euler-tentamen-tonnetz-1739.svg",
+      "image_alt": "Essay on a New Theory of Music (Tonnetz Pitch Lattice & Gradus Suavitatis)",
+      "facets": {
+        "author": "Leonhard Euler",
+        "year": "1739",
+        "year_sort": 1739,
+        "year_display": "1739",
+        "languages": [
+          "Latin"
+        ]
+      }
+    },
+    "canon/tuning-temperament/helmholtz-sensations-of-tone": {
+      "id": "canon/tuning-temperament/helmholtz-sensations-of-tone",
+      "docname": "canon/tuning-temperament/helmholtz-sensations-of-tone",
+      "type": "article",
+      "title": "On the Sensations of Tone as a Physiological Basis for the Theory of Music",
+      "url": "https://harmonic-resonance.github.io/orders/canon/tuning-temperament/helmholtz-sensations-of-tone.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Hermann von Helmholtz · 1863 · Harmonic Proportion",
+      "description": "Bridges pure mathematical intervals to acoustic physics and human perception.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_helmholtz-sensations-of-tone.svg",
+      "image_alt": "On the Sensations of Tone as a Physiological Basis for the Theory of Music",
+      "facets": {
+        "author": "Hermann von Helmholtz",
+        "year": "1863",
+        "year_sort": 1863,
+        "year_display": "1863",
+        "languages": [
+          "German",
+          "English"
+        ]
+      }
+    },
+    "canon/tuning-temperament/index": {
+      "id": "canon/tuning-temperament/index",
+      "docname": "canon/tuning-temperament/index",
+      "type": "article",
+      "title": "Harmonic Ratios, Monochords & Tuning Orders",
+      "url": "https://harmonic-resonance.github.io/orders/canon/tuning-temperament/",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Pillar 1 · 8 Works",
+      "description": "Exact rational pitch systems from Pythagoras, Ptolemy, Boethius, and Zarlino to Euler’s Tonnetz and Partch — 8 canonical entries (Tradition), Tarentum, Ptolemy, Boethius, Zarlino, and 3 more).",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/pillar_tuning-temperament.svg",
+      "image_alt": "Harmonic Ratios, Monochords & Tuning Orders"
+    },
+    "canon/tuning-temperament/partch-genesis-of-a-music": {
+      "id": "canon/tuning-temperament/partch-genesis-of-a-music",
+      "docname": "canon/tuning-temperament/partch-genesis-of-a-music",
+      "type": "article",
+      "title": "Genesis of a Music (11-Limit Tonality Diamond & 43-Tone Just Intonation)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/tuning-temperament/partch-genesis-of-a-music.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Harry Partch · 1949 · Harmonic Proportion",
+      "description": "Demonstrates radical expansion of rational tuning beyond 12-tone equal temperament.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_partch-genesis-of-a-music.svg",
+      "image_alt": "Genesis of a Music (11-Limit Tonality Diamond & 43-Tone Just Intonation)",
+      "facets": {
+        "author": "Harry Partch",
+        "year": "1949",
+        "year_sort": 1949,
+        "year_display": "1949",
+        "languages": [
+          "English"
+        ]
+      }
+    },
+    "canon/tuning-temperament/ptolemy-harmonika": {
+      "id": "canon/tuning-temperament/ptolemy-harmonika",
+      "docname": "canon/tuning-temperament/ptolemy-harmonika",
+      "type": "article",
+      "title": "Harmonics (5-Limit Just Intonation & Syntonic Diatonic Scale)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/tuning-temperament/ptolemy-harmonika.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Claudius Ptolemy · c. 150 CE · Harmonic Proportion",
+      "description": "Canonized the exact 5-limit just intonation ratios later adopted by Zarlino and Palladio.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_ptolemy-harmonika.svg",
+      "image_alt": "Harmonics (5-Limit Just Intonation & Syntonic Diatonic Scale)",
+      "facets": {
+        "author": "Claudius Ptolemy",
+        "year": "c. 150 CE",
+        "year_sort": 150,
+        "year_display": "c. 150 CE",
+        "languages": [
+          "Greek",
+          "Latin",
+          "English"
+        ]
+      }
+    },
+    "canon/tuning-temperament/zarlino-istitutioni-harmoniche": {
+      "id": "canon/tuning-temperament/zarlino-istitutioni-harmoniche",
+      "docname": "canon/tuning-temperament/zarlino-istitutioni-harmoniche",
+      "type": "article",
+      "title": "The Harmonic Institutions (The Senario 1:2:3:4:5:6 & Major/Minor Triads)",
+      "url": "https://harmonic-resonance.github.io/orders/canon/tuning-temperament/zarlino-istitutioni-harmoniche.html",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Gioseffo Zarlino · 1558 · Harmonic Proportion",
+      "description": "Bridges exact rational tuning directly to Renaissance Venetian architectural proportion.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/work_zarlino-istitutioni-harmoniche.svg",
+      "image_alt": "The Harmonic Institutions (The Senario 1:2:3:4:5:6 & Major/Minor Triads)",
+      "facets": {
+        "author": "Gioseffo Zarlino",
+        "year": "1558",
+        "year_sort": 1558,
+        "year_display": "1558",
+        "languages": [
+          "Italian",
+          "English"
+        ]
+      }
     },
     "changelog": {
       "id": "changelog",
@@ -44,7 +529,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Initialize harmonic_resonance.orders (code archetype): Classic musical, harmonic, tuning, modal, counterpoint, rhythmic, and organological orders with exact-rational parametric engines..",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "changelog"
     },
     "connect": {
@@ -56,7 +541,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Join the discussion, report issues, or contribute via GitHub:",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "Connect"
     },
     "demos/demo": {
@@ -66,8 +551,11 @@
       "title": "Demo",
       "url": "https://harmonic-resonance.github.io/orders/demos/demo.html",
       "kicker": "Harmonic Resonance • orders",
-      "description_source": "empty",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "hero_kicker": "Executable Python Demo",
+      "description": "Runs the harmonic-resonance/orders shelf summary, parametric model engine, and SVG plate exporter end to end.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/euler_tonnetz_orders.svg",
       "image_alt": "Demo"
     },
     "demos/index": {
@@ -79,7 +567,8 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Executable demonstration scripts in demos/:",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/euler_tonnetz_orders.svg",
       "image_alt": "Demos"
     },
     "glossary": {
@@ -91,7 +580,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "A cyclic beat pattern E(k, n) distributing k pulses as evenly as possible across n steps via Bjorklund’s implementation of Euclid’s Book VII GCD algorithm.",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "Glossary"
     },
     "index": {
@@ -103,9 +592,9 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Music is the acoustic sister of geometry and architecture in the classical Quadrivium. harmonic-resonance/orders gathers the foundational treatises and classification systems of musical order — from Euclid’s Sectio Canonis, Ptolemy…",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
-      "image": "https://harmonic-resonance.github.io/orders/_static/images/euler_tonnetz_orders.svg",
-      "image_alt": "Euler 1739 5-Limit Harmonic Tonnetz and Monochord Consonance Ladder"
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image_alt": "Harmonic and Musical Orders Medallion"
     },
     "log/26.337-000000/index": {
       "id": "log/26.337-000000/index",
@@ -114,9 +603,10 @@
       "title": "Initialize orders (code)",
       "url": "https://harmonic-resonance.github.io/orders/log/26.337-000000/",
       "kicker": "Harmonic Resonance • orders",
-      "description": "Initialized harmonic_resonance.orders (code archetype) via clerk init: Classic musical, harmonic, tuning, modal, counterpoint, rhythmic, and organological orders with exact-rational parametric engines..",
-      "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "description": "Initialized the orders repository, structured shelf catalog, parametric models, and Sphinx documentation pipeline.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "Initialize orders (code)",
       "facets": {
         "author": "phiarchitect",
@@ -139,7 +629,8 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Chronological development and research log for harmonic_resonance.orders.",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "Log"
     },
     "modules/api/src/harmonic_resonance/orders/__main__/index": {
@@ -151,7 +642,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Module execution entrypoint for python -m harmonic_resonance.orders.",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "src.harmonic_resonance.orders.__main__"
     },
     "modules/api/src/harmonic_resonance/orders/app/index": {
@@ -163,7 +654,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "CLI entrypoint for querying harmonic-resonance/orders tuning, modal, and groove engines.",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "src.harmonic_resonance.orders.app"
     },
     "modules/api/src/harmonic_resonance/orders/catalog/index": {
@@ -175,7 +666,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Typed shelf catalog models and JSON loader for musical and harmonic orders.",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "src.harmonic_resonance.orders.catalog"
     },
     "modules/api/src/harmonic_resonance/orders/harvester/index": {
@@ -187,7 +678,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Rights-aware archival harvester and SHA-256 provenance ledger for Harmonic Orders.",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "src.harmonic_resonance.orders.harvester"
     },
     "modules/api/src/harmonic_resonance/orders/index": {
@@ -199,7 +690,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Classic musical, tuning, modal, counterpoint, rhythmic, and organological orders.",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "src.harmonic_resonance.orders"
     },
     "modules/api/src/harmonic_resonance/orders/parametric/index": {
@@ -211,7 +702,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Exact-rational musical tuning, Tonnetz, modal, counterpoint, groove & organology engines.",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "src.harmonic_resonance.orders.parametric"
     },
     "modules/index": {
@@ -223,20 +714,50 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "API summary for harmonic_resonance.orders:",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "Modules"
     },
-    "process/index": {
-      "id": "process/index",
-      "docname": "process/index",
+    "studies/euclidean-rhythms/index": {
+      "id": "studies/euclidean-rhythms/index",
+      "docname": "studies/euclidean-rhythms/index",
       "type": "article",
-      "title": "Gathering, Diagram Capture & Parametric Process",
-      "url": "https://harmonic-resonance.github.io/orders/process/",
+      "title": "Euclidean Rhythm Necklaces & Groove Cycles",
+      "url": "https://harmonic-resonance.github.io/orders/studies/euclidean-rhythms/",
       "kicker": "Harmonic Resonance • orders",
-      "description": "harmonic-resonance/orders runs the identical 6-stage Orders Protocol v1.0 shared across all five phi ARCHITECT organizations:",
-      "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
-      "image_alt": "Gathering, Diagram Capture & Parametric Process"
+      "hero_kicker": "Bjorklund Algorithm · Tresillo · Cinquillo · Bossa · Clave",
+      "description": "Generates maximally even musical timelines E(k, n) via Euclid’s greatest-common-divisor algorithm — unifying Afro-Cuban tresillo, cinquillo, bossa nova, and West African bell cycles.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/study_euclidean-rhythms.svg",
+      "image_alt": "Euclidean Rhythm Necklaces & Groove Cycles"
+    },
+    "studies/gregorian-octoechos/index": {
+      "id": "studies/gregorian-octoechos/index",
+      "docname": "studies/gregorian-octoechos/index",
+      "type": "article",
+      "title": "Eight Gregorian Church Modes (Octoechos)",
+      "url": "https://harmonic-resonance.github.io/orders/studies/gregorian-octoechos/",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Authentic & Plagal Pairs · Finals D, E, F, G · Tenors",
+      "description": "Pairs the four monastic finals (D, E, F, G) into Authentic (Modes I, III, V, VII) and Plagal (Modes II, IV, VI, VIII) ambitus ranges with exact reciting tones feeding harmonic-resonance/chants.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/study_gregorian-octoechos.svg",
+      "image_alt": "Eight Gregorian Church Modes (Octoechos)"
+    },
+    "studies/hornbostel-sachs-organology/index": {
+      "id": "studies/hornbostel-sachs-organology/index",
+      "docname": "studies/hornbostel-sachs-organology/index",
+      "type": "article",
+      "title": "Hornbostel–Sachs Decimal Organology (1914)",
+      "url": "https://harmonic-resonance.github.io/orders/studies/hornbostel-sachs-organology/",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Classes 1–5 · Acoustic Transduction · Multitrack Stems",
+      "description": "Aligns the five decimal Hornbostel–Sachs acoustic instrument families (Idiophones through Electrophones) with multitrack groove stems and Dewey/UDC library principles.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/plates/study_hornbostel-sachs-organology.svg",
+      "image_alt": "Hornbostel–Sachs Decimal Organology (1914)"
     },
     "studies/index": {
       "id": "studies/index",
@@ -245,11 +766,26 @@
       "title": "Parametric Tuning, Modal & Groove Studies",
       "url": "https://harmonic-resonance.github.io/orders/studies/",
       "kicker": "Harmonic Resonance • orders",
-      "description": "harmonic_resonance.orders.PTOLEMAIC_JUST_SCALE encodes pure 5-limit consonance ratios alongside Leonhard Euler’s 1739 prime-factor consonance index G(p/q) = 1 + sum(p_i - 1):",
-      "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "hero_kicker": "4 Executable Studies",
+      "description": "Four executable musical-order studies covering Ptolemaic/Zarlino 5-limit scales, Euler’s Gradus Suavitatis, Gregorian Octoechos modes, Euclidean rhythm cycles, and Hornbostel–Sachs organology.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image": "https://harmonic-resonance.github.io/orders/_static/images/euler_tonnetz_orders.svg",
-      "image_alt": "Euler 1739 5-Limit Harmonic Tonnetz and Monochord Ladder"
+      "image_alt": "Parametric Tuning, Modal & Groove Studies"
+    },
+    "studies/just-intonation-tonnetz/index": {
+      "id": "studies/just-intonation-tonnetz/index",
+      "docname": "studies/just-intonation-tonnetz/index",
+      "type": "article",
+      "title": "Ptolemaic / Zarlino 5-Limit Scale & Euler Gradus Suavitatis",
+      "url": "https://harmonic-resonance.github.io/orders/studies/just-intonation-tonnetz/",
+      "kicker": "Harmonic Resonance • orders",
+      "hero_kicker": "Exact Rational Ratios · G(p/q) Consonance · 1739 Tonnetz",
+      "description": "Encodes pure 5-limit consonance ratios alongside Leonhard Euler’s 1739 prime-factor consonance index G(p/q), highlighting the 81/80 syntonic comma against Pythagorean tuning.",
+      "description_source": "meta",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
+      "image": "https://harmonic-resonance.github.io/orders/_static/images/euler_tonnetz_orders.svg",
+      "image_alt": "Ptolemaic / Zarlino 5-Limit Scale & Euler Gradus Suavitatis"
     },
     "todos/index": {
       "id": "todos/index",
@@ -259,7 +795,7 @@
       "url": "https://harmonic-resonance.github.io/orders/todos/",
       "kicker": "Harmonic Resonance • orders",
       "description_source": "empty",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "Todos"
     },
     "usage/index": {
@@ -271,7 +807,7 @@
       "kicker": "Harmonic Resonance • orders",
       "description": "Run the orders command-line interface or verify the repository locally with uv on Python 3.13:",
       "description_source": "fallback",
-      "emblem": "https://harmonic-resonance.github.io/orders/_static/logo.png",
+      "emblem": "https://harmonic-resonance.github.io/orders/_static/medallion.svg",
       "image_alt": "Usage"
     }
   },
