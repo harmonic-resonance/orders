@@ -1,5 +1,5 @@
 :navigation: header
-:order: 20
+:order: 1
 :nav_title: Canon
 :breadcrumb_title: Canon
 :kicker: 4 Pillars · 18 Canonical Works
